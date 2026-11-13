@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Privacy Policy — MaxTV Player</title><link rel="icon" href="/maxtv-player/icon.png"><style>body{margin:0;background:#0B0B10;color:#e8e6ef;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 20px 64px}a{color:#ff8a3d}h1,h2{color:#fff}h1{color:#ff6a1a}
+table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}th,td{border:1px solid #3B0764;padding:6px 8px;vertical-align:top}th{background:#22093a}
+code{background:#1c1530;padding:1px 4px;border-radius:4px}hr{border:0;border-top:1px solid #3B0764}
+.btn{display:inline-block;background:linear-gradient(90deg,#c2410c,#ea580c);color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600}</style></head><body><main>
+<h1>Privacy Policy — MaxTV Player</h1>
+<p><strong>Effective date:</strong> 13 November 2026
+<strong>Developer:</strong> Maslarski (contact: maslarskizharko@yahoo.com)
+<strong>Application:</strong> MaxTV Player (Android package <code>com.maslarski.iptv</code>; Samsung Tizen and LG webOS TV apps <code>com.maslarski.maxtv</code>)</p>
+<p>MaxTV Player is a general-purpose media player for Android TV, Fire TV, Android devices and Samsung / LG smart TVs. It plays
+IPTV playlists (M3U/M3U8, Xtream Codes) and electronic programme guides (XMLTV) <strong>that you supply
+yourself</strong>. The app does not include, sell, host, or recommend any television channels, video content,
+or playlist sources. You are solely responsible for the legality of the content you choose to load.</p>
+<p>This policy explains what data the app processes, why, where it is stored, and the choices you have.</p>
+<hr />
+<h2>1. Summary</h2>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Purpose</th>
+<th>Where it goes</th>
+<th>Retention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pseudonymous device identifier (derived from Android ID, or the TV's Samsung DUID / LG device ID) and a random anonymous Firebase user ID</td>
+<td>Free-trial and licence status tracking; restricting each record to the installation that owns it</td>
+<td>Google Firebase Firestore (Google Cloud, EU/US regions)</td>
+<td>While the device record exists; deletable on request</td>
+</tr>
+<tr>
+<td>Device model, app version, first-seen / last-seen timestamps, subscription status, plan, expiry, activation key redeemed</td>
+<td>Licence validation and support</td>
+<td>Firebase Firestore</td>
+<td>Same as above</td>
+</tr>
+<tr>
+<td>Crash reports and performance traces (stack traces, device model, OS version, app version, anonymised session)</td>
+<td>App stability and performance diagnostics</td>
+<td>Sentry (Functional Software, Inc.), EU data centre (<code>ingest.de.sentry.io</code>)</td>
+<td>90 days (Sentry default)</td>
+</tr>
+<tr>
+<td>Playlist URLs, Xtream credentials, EPG URLs, favourites, watch progress, reminders, parental PIN (hashed), settings</td>
+<td>Core app functionality</td>
+<td><strong>Only on your device</strong> (app-private sandboxed storage; encrypted at rest only where your device's Android file-based encryption is enabled)</td>
+<td>Until you delete the playlist or uninstall</td>
+</tr>
+<tr>
+<td>Movie / series titles you browse</td>
+<td>Fetching artwork and synopses</td>
+<td>The Movie Database (TMDB) API</td>
+<td>Not stored by us; TMDB terms apply</td>
+</tr>
+<tr>
+<td>Purchase token (if you buy via Google Play)</td>
+<td>Verifying the lifetime licence</td>
+<td>Google Play Billing</td>
+<td>Managed by Google Play</td>
+</tr>
+</tbody>
+</table>
+<p>We do <strong>not</strong> collect names, e-mail addresses, phone numbers, contacts, precise or coarse location,
+advertising identifiers, photos, microphone or camera data. The app contains <strong>no advertising SDKs</strong>
+and <strong>no analytics SDK</strong> (Firebase Analytics is not included in the build).</p>
+<hr />
+<h2>2. Device identifier and Firebase Firestore (trial &amp; licence tracking)</h2>
+<p>To offer a 7-day free trial that cannot be reset by clearing app data or changing the device clock, the
+app registers each installation in a Firebase Firestore database:</p>
+<ul>
+<li><strong>Identifier.</strong> A stable, pseudonymous identifier is derived from the device's <code>ANDROID_ID</code> via a
+  one-way hash and formatted as a MAC-style string (e.g. <code>7A:3F:0C:91:B2:E4</code>). It is <strong>not</strong> the
+  hardware MAC address of any network interface, it cannot be reversed to the Android ID, and it
+  resets when the device is factory-reset. On Samsung and LG TVs the identifier is derived the same
+  way from the TV's platform device ID (Samsung DUID, LG device ID).</li>
+<li><strong>Anonymous sign-in.</strong> The app signs in to Firebase Authentication anonymously. This creates a
+  random user ID with no name, e-mail or other account data; it is stored in <code>devices/{deviceId}</code> as
+  <code>owner</code> so that only that installation can read or change its record.</li>
+<li><strong>Activation keys.</strong> When you enter an activation key, the app checks it online against
+  <code>licenseKeys/{key}</code> and marks it as used by your device identifier; the key, its plan and the
+  redemption time are stored with your device record. This value is displayed to you in <em>Settings → Account
+  Details</em> so you can quote it when requesting activation or deletion.</li>
+<li><strong>Fields stored</strong> in <code>devices/{deviceId}</code>: <code>deviceId</code>, <code>createdAt</code> (server timestamp),
+  <code>lastSeenAt</code> (server timestamp), <code>appVersion</code>, <code>model</code> (manufacturer + model),
+  <code>subscriptionStatus</code> (<code>trial</code>, <code>active</code>, <code>expired</code>), <code>plan</code>, <code>expiresAt</code>, <code>activatedAt</code>, <code>owner</code>, <code>licenseKey</code>, and optional
+  <code>remotePlaylistUrl</code>, <code>remotePlaylistName</code> and <code>remoteEpgUrl</code> fields that an administrator may set,
+  at the request of the device owner, to pre-configure that owner's own playlist on the device.</li>
+<li><strong>Server-side timestamps</strong> are used so that the trial length is measured by Google's servers, not
+  by the device clock.</li>
+<li><strong>Security.</strong> Data is transmitted over TLS. Firestore security rules require Firebase sign-in and let each
+  installation read and update only the device document it owns. Firebase App Check may be used to reject requests that do not
+  originate from the genuine app. Firestore data is stored by Google LLC under the
+  <a href="https://firebase.google.com/terms/data-processing-terms">Firebase Data Processing and Security Terms</a>.</li>
+<li><strong>Offline.</strong> The last known licence status is cached locally so the app works without a network
+  connection; it re-synchronises when connectivity returns.</li>
+</ul>
+<p>The legal basis for this processing (GDPR Art. 6(1)(b) and (f)) is performance of the licence
+agreement and our legitimate interest in preventing trial abuse.</p>
+<h2>3. Crash and performance reporting (Sentry)</h2>
+<p>The app uses the Sentry Android SDK to detect crashes and slow operations so we can fix them.</p>
+<ul>
+<li><strong>What is sent:</strong> exception type and stack trace, thread state, app version and build, Android
+  version, device manufacturer/model, memory and storage headroom, screen orientation, locale,
+  network type (Wi-Fi / cellular), and breadcrumbs describing recent app screens. A random session
+  identifier groups events from the same app run.</li>
+<li><strong>Anonymisation:</strong> Sentry's <em>send default PII</em> option is <strong>disabled</strong>. No user name, e-mail, or
+  IP address is attached to events — the client IP is discarded by Sentry at ingestion rather than
+  stored. Screenshots and view hierarchies are <strong>not</strong> captured. Playlist URLs and Xtream
+  credentials are never included in error messages; network spans record only the host name of
+  non-streaming API calls, and video segment requests are excluded from tracing entirely.</li>
+<li><strong>Sampling:</strong> performance traces are recorded for 20 % of sessions in production builds.</li>
+<li><strong>Location &amp; retention:</strong> events are processed in Sentry's EU region (Frankfurt) and deleted after
+  90 days. Sentry acts as our processor under its
+  <a href="https://sentry.io/legal/dpa/">Data Processing Addendum</a>.</li>
+</ul>
+<p>Firebase Crashlytics is <strong>not</strong> used.</p>
+<h2>4. Data stored only on your device</h2>
+<p>The following never leaves your device unless you export or back it up yourself:</p>
+<ul>
+<li>Playlist sources: M3U/M3U8 URLs, Xtream Codes server address, username and password, EPG URLs.</li>
+<li>Parsed channel, film, series and programme-guide data (Room database).</li>
+<li>Favourites, hidden/reordered categories and channels, watch progress and "continue watching".</li>
+<li>Programme reminders and auto-switch alarms.</li>
+<li>Parental-control PIN — stored only as a SHA-256 hash, never in plain text.</li>
+<li>Preferences: language, refresh interval, last-watched channel, playback settings.</li>
+<li>Cached artwork (disk cache, max 256 MB).</li>
+</ul>
+<p>Android's automatic backup (<code>allowBackup</code>) may include these settings in your Google account backup
+if you have device backup enabled; this is controlled by your Android system settings.</p>
+<h2>5. Third-party services you connect to</h2>
+<ul>
+<li><strong>Your IPTV provider.</strong> When you add a playlist or Xtream account, the app connects directly from
+  your device to the server you specify to download the playlist, EPG and media streams. That
+  provider sees your IP address and credentials; its own privacy terms apply. We have no relationship
+  with, and receive no data from, any IPTV provider. Cleartext (HTTP) connections are permitted
+  because many private servers do not offer TLS — use HTTPS URLs where available.</li>
+<li><strong>The Movie Database (TMDB).</strong> For films and series that lack artwork or a synopsis, the app queries
+  the TMDB API with the title (and year, if known) to fetch posters and descriptions. Only the title
+  is sent; no device or account data. TMDB's <a href="https://www.themoviedb.org/privacy-policy">privacy policy</a>
+  applies. This product uses the TMDB API but is not endorsed or certified by TMDB.</li>
+<li><strong>Google Play Billing.</strong> If you purchase the lifetime licence, the transaction is handled entirely by
+  Google Play. We receive a purchase token and product ID to unlock the licence; we never see your
+  payment details.</li>
+</ul>
+<h2>6. Permissions explained</h2>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td>
+<td>Stream media, download playlists/EPG, sync licence status; detect offline mode</td>
+</tr>
+<tr>
+<td><code>WAKE_LOCK</code></td>
+<td>Keep the screen on during playback and finish background playlist refreshes</td>
+</tr>
+<tr>
+<td><code>POST_NOTIFICATIONS</code></td>
+<td>Show the programme reminder you scheduled</td>
+</tr>
+<tr>
+<td><code>SCHEDULE_EXACT_ALARM</code></td>
+<td>Fire a programme reminder or channel auto-switch at the exact start time you chose (Android 12+; falls back to an inexact alarm if you decline)</td>
+</tr>
+</tbody>
+</table>
+<p>The app requests no location, storage, contacts, microphone, camera or background-location
+permissions and runs no foreground services.</p>
+<h2>7. Children</h2>
+<p>MaxTV Player is a general-audience utility and is not directed at children under 13. It contains a
+parental-control PIN so that adults can restrict access to categories they choose. We do not knowingly
+collect personal data from children.</p>
+<h2>8. Your rights and choices</h2>
+<ul>
+<li><strong>View</strong> your device identifier and licence status at any time in <em>Settings → Account Details</em>.</li>
+<li><strong>Delete</strong> your Firestore device record: e-mail the address below quoting the device identifier and
+  we will delete it within 30 days. Note that deletion ends any active licence tied to that device.</li>
+<li><strong>Stop crash reporting:</strong> uninstalling the app stops all reporting; crash data already collected is
+  removed automatically after 90 days.</li>
+<li><strong>Delete local data:</strong> remove a playlist in <em>Settings → Playlists</em>, or uninstall the app / clear
+  storage in Android settings.</li>
+<li>EU/EEA and UK residents may exercise rights of access, rectification, erasure, restriction,
+  portability and objection under the GDPR by contacting us, and may lodge a complaint with their
+  supervisory authority.</li>
+</ul>
+<h2>9. Data sharing and sale</h2>
+<p>We do not sell, rent, or share personal data with third parties for their own purposes. Data is
+processed only by the sub-processors listed above (Google Firebase, Sentry, TMDB, Google Play) acting
+on our instructions or under their published terms, and disclosed otherwise only where required by law.</p>
+<h2>10. Security</h2>
+<p>Data in transit to Firebase, Sentry, TMDB and Google Play is encrypted with TLS. Local data, including playlist
+credentials, is stored in the app's private sandboxed storage (Room/DataStore); it is not additionally
+encrypted by the app and is protected by Android's app sandbox and device-level storage encryption. Firestore access is limited by security rules to the record owned by each signed-in installation. No system is perfectly secure; if we become aware of a breach affecting your data we will notify
+you as required by law.</p>
+<h2>11. Changes to this policy</h2>
+<p>We may update this policy when the app's features change. The effective date at the top will be
+revised and material changes will be announced in the app's release notes. The current version is
+always available at the URL published on the Google Play store listing.</p>
+<h2>12. Contact</h2>
+<p>Maslarski — maslarskizharko@yahoo.com</p>
+</main></body></html>
