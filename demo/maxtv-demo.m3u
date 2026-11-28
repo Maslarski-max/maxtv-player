@@ -23,11 +23,11 @@ https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
 https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
 #EXTINF:-1 tvg-id="max-life" tvg-name="Max Life" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-life.png" group-title="Entertainment",Max Life
 https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
-#EXTINF:-1 tvg-name="Big Buck Bunny" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg" group-title="Movies | Open Films",Big Buck Bunny
+#EXTINF:-1 tvg-name="Big Buck Bunny" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/posters/big-buck-bunny-poster.jpg" group-title="Movies | Open Films",Big Buck Bunny
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
-#EXTINF:-1 tvg-name="Elephants Dream" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg" group-title="Movies | Open Films",Elephants Dream
+#EXTINF:-1 tvg-name="Elephants Dream" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/posters/elephants-dream-poster.jpg" group-title="Movies | Open Films",Elephants Dream
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
-#EXTINF:-1 tvg-name="Sintel" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg" group-title="Movies | Open Films",Sintel
+#EXTINF:-1 tvg-name="Sintel" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/posters/sintel-poster.jpg" group-title="Movies | Open Films",Sintel
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
-#EXTINF:-1 tvg-name="Tears of Steel" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg" group-title="Movies | Open Films",Tears of Steel
+#EXTINF:-1 tvg-name="Tears of Steel" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/posters/tears-of-steel-poster.jpg" group-title="Movies | Open Films",Tears of Steel
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
