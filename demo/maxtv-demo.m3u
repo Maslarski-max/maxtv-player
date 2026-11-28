@@ -1,0 +1,33 @@
+#EXTM3U url-tvg="https://maslarski-max.github.io/maxtv-player/demo/epg.xml"
+#EXTINF:-1 tvg-id="max-news" tvg-name="Max News HD" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-news.png" group-title="News",Max News HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="max-sport" tvg-name="Max Sport HD" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-sport.png" group-title="Sports",Max Sport HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="max-sport2" tvg-name="Max Sport 2" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-sport2.png" group-title="Sports",Max Sport 2
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="max-movies" tvg-name="Max Movies HD" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-movies.png" group-title="Cinema",Max Movies HD
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="max-cinema" tvg-name="Max Cinema" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-cinema.png" group-title="Cinema",Max Cinema
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="max-kids" tvg-name="Max Kids" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-kids.png" group-title="Kids",Max Kids
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="max-toons" tvg-name="Max Toons" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-toons.png" group-title="Kids",Max Toons
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="max-music" tvg-name="Max Music" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-music.png" group-title="Music",Max Music
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-id="max-hits" tvg-name="Max Hits" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-hits.png" group-title="Music",Max Hits
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="nature-hd" tvg-name="Nature HD" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/nature-hd.png" group-title="Documentary",Nature HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="planet-docs" tvg-name="Planet Docs" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/planet-docs.png" group-title="Documentary",Planet Docs
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8
+#EXTINF:-1 tvg-id="max-life" tvg-name="Max Life" tvg-logo="https://maslarski-max.github.io/maxtv-player/demo/logos/max-life.png" group-title="Entertainment",Max Life
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8
+#EXTINF:-1 tvg-name="Big Buck Bunny" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/BigBuckBunny.jpg" group-title="Movies | Open Films",Big Buck Bunny
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-name="Elephants Dream" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/ElephantsDream.jpg" group-title="Movies | Open Films",Elephants Dream
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+#EXTINF:-1 tvg-name="Sintel" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/Sintel.jpg" group-title="Movies | Open Films",Sintel
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 tvg-name="Tears of Steel" tvg-logo="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/images/TearsOfSteel.jpg" group-title="Movies | Open Films",Tears of Steel
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
