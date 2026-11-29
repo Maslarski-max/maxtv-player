@@ -1,7 +1,7 @@
 # Privacy Policy — MaxTV Player
 
 **Effective date:** 13 November 2026
-**Developer:** Maslarski (contact: maslarskizharko@yahoo.com)
+**Developer:** Zandi Lab – Zharko Maslarski (contact: zandilab.support@gmail.com)
 **Application:** MaxTV Player (Android package `com.maslarski.iptv`; Samsung Tizen and LG webOS TV apps `com.maslarski.maxtv`)
 
 MaxTV Player is a general-purpose media player for Android TV, Fire TV, Android devices and Samsung / LG smart TVs. It plays
@@ -166,4 +166,4 @@ always available at the URL published on the Google Play store listing.
 
 ## 12. Contact
 
-Maslarski — maslarskizharko@yahoo.com
+Zandi Lab – Zharko Maslarski — zandilab.support@gmail.com
