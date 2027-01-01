@@ -12,26 +12,6 @@
   <channel id="nature-hd"><display-name>Nature HD</display-name><icon src="https://maslarski-max.github.io/maxtv-player/demo/logos/nature-hd.png"/></channel>
   <channel id="planet-docs"><display-name>Planet Docs</display-name><icon src="https://maslarski-max.github.io/maxtv-player/demo/logos/planet-docs.png"/></channel>
   <channel id="max-life"><display-name>Max Life</display-name><icon src="https://maslarski-max.github.io/maxtv-player/demo/logos/max-life.png"/></channel>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="max-news"><title>Business Hour</title><desc>Business Hour on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230020000 +0000" stop="20261230040000 +0000" channel="max-news"><title>Weather and Traffic</title><desc>Weather and Traffic on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="max-news"><title>Business Hour</title><desc>Business Hour on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230050000 +0000" stop="20261230070000 +0000" channel="max-news"><title>Weather and Traffic</title><desc>Weather and Traffic on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230070000 +0000" stop="20261230073000 +0000" channel="max-news"><title>Evening News</title><desc>Evening News on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230073000 +0000" stop="20261230080000 +0000" channel="max-news"><title>World Today</title><desc>World Today on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="max-news"><title>Weather and Traffic</title><desc>Weather and Traffic on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230090000 +0000" stop="20261230103000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230103000 +0000" stop="20261230113000 +0000" channel="max-news"><title>Evening News</title><desc>Evening News on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230113000 +0000" stop="20261230123000 +0000" channel="max-news"><title>World Today</title><desc>World Today on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230123000 +0000" stop="20261230140000 +0000" channel="max-news"><title>Tech Review</title><desc>Tech Review on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230140000 +0000" stop="20261230153000 +0000" channel="max-news"><title>Tech Review</title><desc>Tech Review on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230153000 +0000" stop="20261230163000 +0000" channel="max-news"><title>Business Hour</title><desc>Business Hour on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230163000 +0000" stop="20261230183000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230183000 +0000" stop="20261230200000 +0000" channel="max-news"><title>Evening News</title><desc>Evening News on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230200000 +0000" stop="20261230220000 +0000" channel="max-news"><title>Evening News</title><desc>Evening News on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="max-news"><title>Business Hour</title><desc>Business Hour on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="max-news"><title>World Today</title><desc>World Today on Max News HD. Demo programme guide.</desc></programme>
   <programme start="20261231020000 +0000" stop="20261231040000 +0000" channel="max-news"><title>World Today</title><desc>World Today on Max News HD. Demo programme guide.</desc></programme>
   <programme start="20261231040000 +0000" stop="20261231053000 +0000" channel="max-news"><title>Tech Review</title><desc>Tech Review on Max News HD. Demo programme guide.</desc></programme>
@@ -193,27 +173,25 @@
   <programme start="20270107210000 +0000" stop="20270107213000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
   <programme start="20270107213000 +0000" stop="20270107223000 +0000" channel="max-news"><title>Evening News</title><desc>Evening News on Max News HD. Demo programme guide.</desc></programme>
   <programme start="20270107223000 +0000" stop="20270108000000 +0000" channel="max-news"><title>World Today</title><desc>World Today on Max News HD. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="max-sport"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="max-sport"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230020000 +0000" stop="20261230023000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230023000 +0000" stop="20261230043000 +0000" channel="max-sport"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230043000 +0000" stop="20261230060000 +0000" channel="max-sport"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230060000 +0000" stop="20261230063000 +0000" channel="max-sport"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230063000 +0000" stop="20261230073000 +0000" channel="max-sport"><title>Sports Center</title><desc>Sports Center on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230073000 +0000" stop="20261230093000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230093000 +0000" stop="20261230103000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230103000 +0000" stop="20261230120000 +0000" channel="max-sport"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="max-sport"><title>Sports Center</title><desc>Sports Center on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230130000 +0000" stop="20261230143000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230143000 +0000" stop="20261230163000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="max-sport"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="max-sport"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="max-sport"><title>Match Day Live</title><desc>Match Day Live on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="max-sport"><title>Sports Center</title><desc>Sports Center on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="max-sport"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230203000 +0000" stop="20261230220000 +0000" channel="max-sport"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="max-sport"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108013000 +0000" channel="max-news"><title>Weather and Traffic</title><desc>Weather and Traffic on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108013000 +0000" stop="20270108020000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108020000 +0000" stop="20270108023000 +0000" channel="max-news"><title>Evening News</title><desc>Evening News on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108023000 +0000" stop="20270108040000 +0000" channel="max-news"><title>Business Hour</title><desc>Business Hour on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108040000 +0000" stop="20270108053000 +0000" channel="max-news"><title>Business Hour</title><desc>Business Hour on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108053000 +0000" stop="20270108063000 +0000" channel="max-news"><title>Tech Review</title><desc>Tech Review on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108063000 +0000" stop="20270108073000 +0000" channel="max-news"><title>Evening News</title><desc>Evening News on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108073000 +0000" stop="20270108083000 +0000" channel="max-news"><title>Evening News</title><desc>Evening News on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108083000 +0000" stop="20270108093000 +0000" channel="max-news"><title>Weather and Traffic</title><desc>Weather and Traffic on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108093000 +0000" stop="20270108110000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108110000 +0000" stop="20270108120000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108120000 +0000" stop="20270108130000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108130000 +0000" stop="20270108150000 +0000" channel="max-news"><title>Weather and Traffic</title><desc>Weather and Traffic on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108150000 +0000" stop="20270108170000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108170000 +0000" stop="20270108190000 +0000" channel="max-news"><title>Weather and Traffic</title><desc>Weather and Traffic on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108190000 +0000" stop="20270108203000 +0000" channel="max-news"><title>Tech Review</title><desc>Tech Review on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108203000 +0000" stop="20270108213000 +0000" channel="max-news"><title>Business Hour</title><desc>Business Hour on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108213000 +0000" stop="20270108230000 +0000" channel="max-news"><title>Morning Briefing</title><desc>Morning Briefing on Max News HD. Demo programme guide.</desc></programme>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="max-news"><title>Evening News</title><desc>Evening News on Max News HD. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="max-sport"><title>Sports Center</title><desc>Sports Center on Max Sport HD. Demo programme guide.</desc></programme>
   <programme start="20261231003000 +0000" stop="20261231013000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
   <programme start="20261231013000 +0000" stop="20261231030000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
@@ -376,28 +354,26 @@
   <programme start="20270107203000 +0000" stop="20270107223000 +0000" channel="max-sport"><title>Match Day Live</title><desc>Match Day Live on Max Sport HD. Demo programme guide.</desc></programme>
   <programme start="20270107223000 +0000" stop="20270107233000 +0000" channel="max-sport"><title>Match Day Live</title><desc>Match Day Live on Max Sport HD. Demo programme guide.</desc></programme>
   <programme start="20270107233000 +0000" stop="20270108000000 +0000" channel="max-sport"><title>Match Day Live</title><desc>Match Day Live on Max Sport HD. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230013000 +0000" channel="max-sport2"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230013000 +0000" stop="20261230023000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230023000 +0000" stop="20261230043000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230043000 +0000" stop="20261230053000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230053000 +0000" stop="20261230063000 +0000" channel="max-sport2"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230063000 +0000" stop="20261230080000 +0000" channel="max-sport2"><title>Basketball Night</title><desc>Basketball Night on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="max-sport2"><title>Motor Weekend</title><desc>Motor Weekend on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="max-sport2"><title>Basketball Night</title><desc>Basketball Night on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230093000 +0000" stop="20261230103000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230103000 +0000" stop="20261230113000 +0000" channel="max-sport2"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230113000 +0000" stop="20261230123000 +0000" channel="max-sport2"><title>Basketball Night</title><desc>Basketball Night on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="max-sport2"><title>Basketball Night</title><desc>Basketball Night on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="max-sport2"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230170000 +0000" stop="20261230183000 +0000" channel="max-sport2"><title>Motor Weekend</title><desc>Motor Weekend on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230183000 +0000" stop="20261230193000 +0000" channel="max-sport2"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230193000 +0000" stop="20261230203000 +0000" channel="max-sport2"><title>Motor Weekend</title><desc>Motor Weekend on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230203000 +0000" stop="20261230220000 +0000" channel="max-sport2"><title>Motor Weekend</title><desc>Motor Weekend on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="max-sport2"><title>Motor Weekend</title><desc>Motor Weekend on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="max-sport2"><title>Motor Weekend</title><desc>Motor Weekend on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108013000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108013000 +0000" stop="20270108033000 +0000" channel="max-sport"><title>Sports Center</title><desc>Sports Center on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108033000 +0000" stop="20270108043000 +0000" channel="max-sport"><title>Sports Center</title><desc>Sports Center on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108043000 +0000" stop="20270108060000 +0000" channel="max-sport"><title>Sports Center</title><desc>Sports Center on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108060000 +0000" stop="20270108063000 +0000" channel="max-sport"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108063000 +0000" stop="20270108080000 +0000" channel="max-sport"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108080000 +0000" stop="20270108100000 +0000" channel="max-sport"><title>Match Day Live</title><desc>Match Day Live on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108100000 +0000" stop="20270108110000 +0000" channel="max-sport"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108110000 +0000" stop="20270108120000 +0000" channel="max-sport"><title>Sports Center</title><desc>Sports Center on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108120000 +0000" stop="20270108130000 +0000" channel="max-sport"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108130000 +0000" stop="20270108143000 +0000" channel="max-sport"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108143000 +0000" stop="20270108150000 +0000" channel="max-sport"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108150000 +0000" stop="20270108170000 +0000" channel="max-sport"><title>Sports Center</title><desc>Sports Center on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108170000 +0000" stop="20270108173000 +0000" channel="max-sport"><title>Match Day Live</title><desc>Match Day Live on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108173000 +0000" stop="20270108190000 +0000" channel="max-sport"><title>Match Day Live</title><desc>Match Day Live on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108190000 +0000" stop="20270108200000 +0000" channel="max-sport"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108200000 +0000" stop="20270108213000 +0000" channel="max-sport"><title>Match Day Live</title><desc>Match Day Live on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108213000 +0000" stop="20270108220000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108220000 +0000" stop="20270108230000 +0000" channel="max-sport"><title>Basketball Night</title><desc>Basketball Night on Max Sport HD. Demo programme guide.</desc></programme>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="max-sport"><title>Match Day Live</title><desc>Match Day Live on Max Sport HD. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="max-sport2"><title>Basketball Night</title><desc>Basketball Night on Max Sport 2. Demo programme guide.</desc></programme>
   <programme start="20261231020000 +0000" stop="20261231040000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
   <programme start="20261231040000 +0000" stop="20261231050000 +0000" channel="max-sport2"><title>Motor Weekend</title><desc>Motor Weekend on Max Sport 2. Demo programme guide.</desc></programme>
@@ -553,24 +529,28 @@
   <programme start="20270107193000 +0000" stop="20270107210000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
   <programme start="20270107210000 +0000" stop="20270107230000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
   <programme start="20270107230000 +0000" stop="20270108000000 +0000" channel="max-sport2"><title>Motor Weekend</title><desc>Motor Weekend on Max Sport 2. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="max-movies"><title>Film Premiere</title><desc>Film Premiere on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230040000 +0000" stop="20261230060000 +0000" channel="max-movies"><title>Action Night</title><desc>Action Night on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230060000 +0000" stop="20261230063000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230063000 +0000" stop="20261230083000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230083000 +0000" stop="20261230093000 +0000" channel="max-movies"><title>Film Premiere</title><desc>Film Premiere on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230093000 +0000" stop="20261230110000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230110000 +0000" stop="20261230130000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230143000 +0000" stop="20261230160000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230160000 +0000" stop="20261230173000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230173000 +0000" stop="20261230193000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230193000 +0000" stop="20261230210000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230210000 +0000" stop="20261230223000 +0000" channel="max-movies"><title>Action Night</title><desc>Action Night on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230223000 +0000" stop="20261230233000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108010000 +0000" stop="20270108020000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108020000 +0000" stop="20270108033000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108033000 +0000" stop="20270108050000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108050000 +0000" stop="20270108063000 +0000" channel="max-sport2"><title>Basketball Night</title><desc>Basketball Night on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108063000 +0000" stop="20270108083000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108083000 +0000" stop="20270108100000 +0000" channel="max-sport2"><title>Basketball Night</title><desc>Basketball Night on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108100000 +0000" stop="20270108103000 +0000" channel="max-sport2"><title>Motor Weekend</title><desc>Motor Weekend on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108103000 +0000" stop="20270108113000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108113000 +0000" stop="20270108123000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108123000 +0000" stop="20270108140000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108140000 +0000" stop="20270108143000 +0000" channel="max-sport2"><title>Basketball Night</title><desc>Basketball Night on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108143000 +0000" stop="20270108150000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108150000 +0000" stop="20270108153000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108153000 +0000" stop="20270108163000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108163000 +0000" stop="20270108173000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108173000 +0000" stop="20270108183000 +0000" channel="max-sport2"><title>Tennis Highlights</title><desc>Tennis Highlights on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108183000 +0000" stop="20270108203000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108203000 +0000" stop="20270108213000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108213000 +0000" stop="20270108223000 +0000" channel="max-sport2"><title>Motor Weekend</title><desc>Motor Weekend on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108223000 +0000" stop="20270108230000 +0000" channel="max-sport2"><title>Goals of the Week</title><desc>Goals of the Week on Max Sport 2. Demo programme guide.</desc></programme>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="max-sport2"><title>Sports Center</title><desc>Sports Center on Max Sport 2. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
   <programme start="20261231020000 +0000" stop="20261231030000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
   <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="max-movies"><title>Action Night</title><desc>Action Night on Max Movies HD. Demo programme guide.</desc></programme>
@@ -744,27 +724,27 @@
   <programme start="20270107203000 +0000" stop="20270107220000 +0000" channel="max-movies"><title>Film Premiere</title><desc>Film Premiere on Max Movies HD. Demo programme guide.</desc></programme>
   <programme start="20270107220000 +0000" stop="20270107230000 +0000" channel="max-movies"><title>Film Premiere</title><desc>Film Premiere on Max Movies HD. Demo programme guide.</desc></programme>
   <programme start="20270107230000 +0000" stop="20270108000000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="max-cinema"><title>Action Night</title><desc>Action Night on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230020000 +0000" stop="20261230040000 +0000" channel="max-cinema"><title>Action Night</title><desc>Action Night on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230040000 +0000" stop="20261230053000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230053000 +0000" stop="20261230070000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230070000 +0000" stop="20261230083000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230083000 +0000" stop="20261230100000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="max-cinema"><title>Action Night</title><desc>Action Night on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="max-cinema"><title>Classic Cinema</title><desc>Classic Cinema on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="max-cinema"><title>Action Night</title><desc>Action Night on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230183000 +0000" stop="20261230193000 +0000" channel="max-cinema"><title>Classic Cinema</title><desc>Classic Cinema on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230193000 +0000" stop="20261230203000 +0000" channel="max-cinema"><title>Classic Cinema</title><desc>Classic Cinema on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230203000 +0000" stop="20261230220000 +0000" channel="max-cinema"><title>Action Night</title><desc>Action Night on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230230000 +0000" stop="20261230233000 +0000" channel="max-cinema"><title>Classic Cinema</title><desc>Classic Cinema on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108010000 +0000" stop="20270108013000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108013000 +0000" stop="20270108020000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108020000 +0000" stop="20270108023000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108023000 +0000" stop="20270108043000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108043000 +0000" stop="20270108063000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108063000 +0000" stop="20270108083000 +0000" channel="max-movies"><title>Action Night</title><desc>Action Night on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108083000 +0000" stop="20270108090000 +0000" channel="max-movies"><title>Film Premiere</title><desc>Film Premiere on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108090000 +0000" stop="20270108100000 +0000" channel="max-movies"><title>Action Night</title><desc>Action Night on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108100000 +0000" stop="20270108110000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108110000 +0000" stop="20270108123000 +0000" channel="max-movies"><title>Film Premiere</title><desc>Film Premiere on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108123000 +0000" stop="20270108133000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108133000 +0000" stop="20270108143000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108143000 +0000" stop="20270108163000 +0000" channel="max-movies"><title>Action Night</title><desc>Action Night on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108163000 +0000" stop="20270108173000 +0000" channel="max-movies"><title>Action Night</title><desc>Action Night on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108173000 +0000" stop="20270108183000 +0000" channel="max-movies"><title>Action Night</title><desc>Action Night on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108183000 +0000" stop="20270108190000 +0000" channel="max-movies"><title>Film Premiere</title><desc>Film Premiere on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108190000 +0000" stop="20270108200000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108200000 +0000" stop="20270108220000 +0000" channel="max-movies"><title>Late Movie</title><desc>Late Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108220000 +0000" stop="20270108233000 +0000" channel="max-movies"><title>Prime Movie</title><desc>Prime Movie on Max Movies HD. Demo programme guide.</desc></programme>
+  <programme start="20270108233000 +0000" stop="20270109000000 +0000" channel="max-movies"><title>Film Premiere</title><desc>Film Premiere on Max Movies HD. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
   <programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
   <programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
@@ -929,26 +909,23 @@
   <programme start="20270107220000 +0000" stop="20270107230000 +0000" channel="max-cinema"><title>Action Night</title><desc>Action Night on Max Cinema. Demo programme guide.</desc></programme>
   <programme start="20270107230000 +0000" stop="20270107233000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
   <programme start="20270107233000 +0000" stop="20270108000000 +0000" channel="max-cinema"><title>Classic Cinema</title><desc>Classic Cinema on Max Cinema. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="max-kids"><title>Animal Friends</title><desc>Animal Friends on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230010000 +0000" stop="20261230023000 +0000" channel="max-kids"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230023000 +0000" stop="20261230033000 +0000" channel="max-kids"><title>Kids Movie</title><desc>Kids Movie on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230033000 +0000" stop="20261230043000 +0000" channel="max-kids"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230043000 +0000" stop="20261230063000 +0000" channel="max-kids"><title>Story Time</title><desc>Story Time on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230063000 +0000" stop="20261230083000 +0000" channel="max-kids"><title>Kids Movie</title><desc>Kids Movie on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230083000 +0000" stop="20261230093000 +0000" channel="max-kids"><title>Animal Friends</title><desc>Animal Friends on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230093000 +0000" stop="20261230103000 +0000" channel="max-kids"><title>Fun Science</title><desc>Fun Science on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230103000 +0000" stop="20261230120000 +0000" channel="max-kids"><title>Fun Science</title><desc>Fun Science on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="max-kids"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="max-kids"><title>Story Time</title><desc>Story Time on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230150000 +0000" stop="20261230160000 +0000" channel="max-kids"><title>Kids Movie</title><desc>Kids Movie on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="max-kids"><title>Story Time</title><desc>Story Time on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="max-kids"><title>Animal Friends</title><desc>Animal Friends on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230180000 +0000" stop="20261230190000 +0000" channel="max-kids"><title>Fun Science</title><desc>Fun Science on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="max-kids"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="max-kids"><title>Story Time</title><desc>Story Time on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230210000 +0000" stop="20261230223000 +0000" channel="max-kids"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230223000 +0000" stop="20261230233000 +0000" channel="max-kids"><title>Fun Science</title><desc>Fun Science on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="max-kids"><title>Animal Friends</title><desc>Animal Friends on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="max-cinema"><title>Action Night</title><desc>Action Night on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108010000 +0000" stop="20270108030000 +0000" channel="max-cinema"><title>Action Night</title><desc>Action Night on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="max-cinema"><title>Classic Cinema</title><desc>Classic Cinema on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108050000 +0000" stop="20270108063000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108063000 +0000" stop="20270108083000 +0000" channel="max-cinema"><title>Classic Cinema</title><desc>Classic Cinema on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108083000 +0000" stop="20270108090000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108090000 +0000" stop="20270108110000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108110000 +0000" stop="20270108130000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108130000 +0000" stop="20270108133000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108133000 +0000" stop="20270108150000 +0000" channel="max-cinema"><title>Classic Cinema</title><desc>Classic Cinema on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108150000 +0000" stop="20270108160000 +0000" channel="max-cinema"><title>Classic Cinema</title><desc>Classic Cinema on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108160000 +0000" stop="20270108180000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108180000 +0000" stop="20270108200000 +0000" channel="max-cinema"><title>Action Night</title><desc>Action Night on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108200000 +0000" stop="20270108210000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108210000 +0000" stop="20270108220000 +0000" channel="max-cinema"><title>Late Movie</title><desc>Late Movie on Max Cinema. Demo programme guide.</desc></programme>
+  <programme start="20270108220000 +0000" stop="20270109000000 +0000" channel="max-cinema"><title>Film Premiere</title><desc>Film Premiere on Max Cinema. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="max-kids"><title>Animal Friends</title><desc>Animal Friends on Max Kids. Demo programme guide.</desc></programme>
   <programme start="20261231020000 +0000" stop="20261231033000 +0000" channel="max-kids"><title>Kids Movie</title><desc>Kids Movie on Max Kids. Demo programme guide.</desc></programme>
   <programme start="20261231033000 +0000" stop="20261231053000 +0000" channel="max-kids"><title>Kids Movie</title><desc>Kids Movie on Max Kids. Demo programme guide.</desc></programme>
@@ -1102,27 +1079,25 @@
   <programme start="20270107203000 +0000" stop="20270107210000 +0000" channel="max-kids"><title>Fun Science</title><desc>Fun Science on Max Kids. Demo programme guide.</desc></programme>
   <programme start="20270107210000 +0000" stop="20270107230000 +0000" channel="max-kids"><title>Story Time</title><desc>Story Time on Max Kids. Demo programme guide.</desc></programme>
   <programme start="20270107230000 +0000" stop="20270108000000 +0000" channel="max-kids"><title>Animal Friends</title><desc>Animal Friends on Max Kids. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230020000 +0000" stop="20261230040000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230070000 +0000" stop="20261230083000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230083000 +0000" stop="20261230100000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230100000 +0000" stop="20261230113000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230113000 +0000" stop="20261230123000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230173000 +0000" stop="20261230183000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230183000 +0000" stop="20261230200000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230200000 +0000" stop="20261230213000 +0000" channel="max-toons"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230223000 +0000" stop="20261230233000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108003000 +0000" channel="max-kids"><title>Kids Movie</title><desc>Kids Movie on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108003000 +0000" stop="20270108013000 +0000" channel="max-kids"><title>Kids Movie</title><desc>Kids Movie on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108013000 +0000" stop="20270108023000 +0000" channel="max-kids"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108023000 +0000" stop="20270108033000 +0000" channel="max-kids"><title>Animal Friends</title><desc>Animal Friends on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108033000 +0000" stop="20270108053000 +0000" channel="max-kids"><title>Animal Friends</title><desc>Animal Friends on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108053000 +0000" stop="20270108060000 +0000" channel="max-kids"><title>Fun Science</title><desc>Fun Science on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108060000 +0000" stop="20270108080000 +0000" channel="max-kids"><title>Story Time</title><desc>Story Time on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108080000 +0000" stop="20270108083000 +0000" channel="max-kids"><title>Story Time</title><desc>Story Time on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108083000 +0000" stop="20270108103000 +0000" channel="max-kids"><title>Kids Movie</title><desc>Kids Movie on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108103000 +0000" stop="20270108120000 +0000" channel="max-kids"><title>Story Time</title><desc>Story Time on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108120000 +0000" stop="20270108130000 +0000" channel="max-kids"><title>Fun Science</title><desc>Fun Science on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108130000 +0000" stop="20270108143000 +0000" channel="max-kids"><title>Animal Friends</title><desc>Animal Friends on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108143000 +0000" stop="20270108163000 +0000" channel="max-kids"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108163000 +0000" stop="20270108173000 +0000" channel="max-kids"><title>Fun Science</title><desc>Fun Science on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108173000 +0000" stop="20270108183000 +0000" channel="max-kids"><title>Story Time</title><desc>Story Time on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108183000 +0000" stop="20270108193000 +0000" channel="max-kids"><title>Story Time</title><desc>Story Time on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108193000 +0000" stop="20270108203000 +0000" channel="max-kids"><title>Kids Movie</title><desc>Kids Movie on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108203000 +0000" stop="20270108223000 +0000" channel="max-kids"><title>Kids Movie</title><desc>Kids Movie on Max Kids. Demo programme guide.</desc></programme>
+  <programme start="20270108223000 +0000" stop="20270109000000 +0000" channel="max-kids"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Kids. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="max-toons"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Toons. Demo programme guide.</desc></programme>
   <programme start="20261231010000 +0000" stop="20261231023000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
   <programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="max-toons"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Toons. Demo programme guide.</desc></programme>
@@ -1292,25 +1267,28 @@
   <programme start="20270107213000 +0000" stop="20270107223000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
   <programme start="20270107223000 +0000" stop="20270107233000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
   <programme start="20270107233000 +0000" stop="20270108000000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230020000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230020000 +0000" stop="20261230040000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230040000 +0000" stop="20261230060000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230070000 +0000" stop="20261230083000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="max-music"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230100000 +0000" stop="20261230113000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230113000 +0000" stop="20261230123000 +0000" channel="max-music"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230123000 +0000" stop="20261230133000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230133000 +0000" stop="20261230150000 +0000" channel="max-music"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="max-music"><title>Live Concert</title><desc>Live Concert on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="max-music"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="max-music"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108020000 +0000" channel="max-toons"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108020000 +0000" stop="20270108040000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108050000 +0000" stop="20270108063000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108063000 +0000" stop="20270108073000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108073000 +0000" stop="20270108083000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108083000 +0000" stop="20270108103000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108103000 +0000" stop="20270108113000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108113000 +0000" stop="20270108133000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108133000 +0000" stop="20270108143000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108143000 +0000" stop="20270108153000 +0000" channel="max-toons"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108153000 +0000" stop="20270108160000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108160000 +0000" stop="20270108163000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108163000 +0000" stop="20270108173000 +0000" channel="max-toons"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108173000 +0000" stop="20270108183000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108183000 +0000" stop="20270108193000 +0000" channel="max-toons"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108193000 +0000" stop="20270108203000 +0000" channel="max-toons"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108203000 +0000" stop="20270108213000 +0000" channel="max-toons"><title>Story Time</title><desc>Story Time on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108213000 +0000" stop="20270108220000 +0000" channel="max-toons"><title>Cartoon Morning</title><desc>Cartoon Morning on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108220000 +0000" stop="20270108230000 +0000" channel="max-toons"><title>Puzzle Club</title><desc>Puzzle Club on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108230000 +0000" stop="20270108233000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
+  <programme start="20270108233000 +0000" stop="20270109000000 +0000" channel="max-toons"><title>Kids Movie</title><desc>Kids Movie on Max Toons. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
   <programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="max-music"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Music. Demo programme guide.</desc></programme>
   <programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
@@ -1476,25 +1454,27 @@
   <programme start="20270107203000 +0000" stop="20270107223000 +0000" channel="max-music"><title>Live Concert</title><desc>Live Concert on Max Music. Demo programme guide.</desc></programme>
   <programme start="20270107223000 +0000" stop="20270107233000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
   <programme start="20270107233000 +0000" stop="20270108000000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230020000 +0000" channel="max-hits"><title>Dance Mix</title><desc>Dance Mix on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230020000 +0000" stop="20261230033000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230033000 +0000" stop="20261230043000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230043000 +0000" stop="20261230060000 +0000" channel="max-hits"><title>Dance Mix</title><desc>Dance Mix on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230060000 +0000" stop="20261230073000 +0000" channel="max-hits"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230073000 +0000" stop="20261230090000 +0000" channel="max-hits"><title>Dance Mix</title><desc>Dance Mix on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230100000 +0000" stop="20261230113000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230113000 +0000" stop="20261230123000 +0000" channel="max-hits"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230123000 +0000" stop="20261230133000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="max-hits"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230180000 +0000" stop="20261230193000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230193000 +0000" stop="20261230213000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230220000 +0000" stop="20261230233000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="max-hits"><title>Dance Mix</title><desc>Dance Mix on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108013000 +0000" channel="max-music"><title>Live Concert</title><desc>Live Concert on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108013000 +0000" stop="20270108033000 +0000" channel="max-music"><title>Live Concert</title><desc>Live Concert on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108033000 +0000" stop="20270108040000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108050000 +0000" stop="20270108053000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108053000 +0000" stop="20270108073000 +0000" channel="max-music"><title>Live Concert</title><desc>Live Concert on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108073000 +0000" stop="20270108080000 +0000" channel="max-music"><title>Live Concert</title><desc>Live Concert on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108080000 +0000" stop="20270108100000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108100000 +0000" stop="20270108103000 +0000" channel="max-music"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108103000 +0000" stop="20270108113000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108113000 +0000" stop="20270108120000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108120000 +0000" stop="20270108140000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108140000 +0000" stop="20270108153000 +0000" channel="max-music"><title>Music Videos</title><desc>Music Videos on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108153000 +0000" stop="20270108163000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108163000 +0000" stop="20270108173000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108173000 +0000" stop="20270108183000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108183000 +0000" stop="20270108203000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108203000 +0000" stop="20270108213000 +0000" channel="max-music"><title>Acoustic Session</title><desc>Acoustic Session on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108213000 +0000" stop="20270108220000 +0000" channel="max-music"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108220000 +0000" stop="20270108233000 +0000" channel="max-music"><title>Live Concert</title><desc>Live Concert on Max Music. Demo programme guide.</desc></programme>
+  <programme start="20270108233000 +0000" stop="20270109000000 +0000" channel="max-music"><title>Live Concert</title><desc>Live Concert on Max Music. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231020000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
   <programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
   <programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
@@ -1657,24 +1637,21 @@
   <programme start="20270107213000 +0000" stop="20270107230000 +0000" channel="max-hits"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Hits. Demo programme guide.</desc></programme>
   <programme start="20270107230000 +0000" stop="20270107233000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
   <programme start="20270107233000 +0000" stop="20270108000000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230020000 +0000" channel="nature-hd"><title>Forest Secrets</title><desc>Forest Secrets on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230030000 +0000" stop="20261230033000 +0000" channel="nature-hd"><title>Wild Planet</title><desc>Wild Planet on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230033000 +0000" stop="20261230043000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230043000 +0000" stop="20261230053000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230053000 +0000" stop="20261230073000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230073000 +0000" stop="20261230090000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230090000 +0000" stop="20261230100000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="nature-hd"><title>Wild Planet</title><desc>Wild Planet on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230110000 +0000" stop="20261230123000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230123000 +0000" stop="20261230133000 +0000" channel="nature-hd"><title>Wild Planet</title><desc>Wild Planet on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230133000 +0000" stop="20261230153000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230153000 +0000" stop="20261230163000 +0000" channel="nature-hd"><title>Wild Planet</title><desc>Wild Planet on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230163000 +0000" stop="20261230183000 +0000" channel="nature-hd"><title>Wild Planet</title><desc>Wild Planet on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230183000 +0000" stop="20261230193000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230193000 +0000" stop="20261230210000 +0000" channel="nature-hd"><title>Wild Planet</title><desc>Wild Planet on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230210000 +0000" stop="20261230230000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108020000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108020000 +0000" stop="20270108040000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108040000 +0000" stop="20270108053000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108053000 +0000" stop="20270108070000 +0000" channel="max-hits"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108070000 +0000" stop="20270108083000 +0000" channel="max-hits"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108083000 +0000" stop="20270108103000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108103000 +0000" stop="20270108123000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108123000 +0000" stop="20270108133000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108133000 +0000" stop="20270108150000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108150000 +0000" stop="20270108163000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108163000 +0000" stop="20270108183000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108183000 +0000" stop="20270108200000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108200000 +0000" stop="20270108210000 +0000" channel="max-hits"><title>Top 20 Countdown</title><desc>Top 20 Countdown on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108210000 +0000" stop="20270108220000 +0000" channel="max-hits"><title>Music Videos</title><desc>Music Videos on Max Hits. Demo programme guide.</desc></programme>
+  <programme start="20270108220000 +0000" stop="20270109000000 +0000" channel="max-hits"><title>Retro Hits</title><desc>Retro Hits on Max Hits. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
   <programme start="20261231010000 +0000" stop="20261231023000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
   <programme start="20261231023000 +0000" stop="20261231043000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
@@ -1826,26 +1803,26 @@
   <programme start="20270107203000 +0000" stop="20270107213000 +0000" channel="nature-hd"><title>Forest Secrets</title><desc>Forest Secrets on Nature HD. Demo programme guide.</desc></programme>
   <programme start="20270107213000 +0000" stop="20270107223000 +0000" channel="nature-hd"><title>Wild Planet</title><desc>Wild Planet on Nature HD. Demo programme guide.</desc></programme>
   <programme start="20270107223000 +0000" stop="20270108000000 +0000" channel="nature-hd"><title>Forest Secrets</title><desc>Forest Secrets on Nature HD. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230020000 +0000" channel="planet-docs"><title>Ancient Worlds</title><desc>Ancient Worlds on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230020000 +0000" stop="20261230040000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230040000 +0000" stop="20261230053000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230060000 +0000" stop="20261230080000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="planet-docs"><title>Ancient Worlds</title><desc>Ancient Worlds on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230093000 +0000" stop="20261230103000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230103000 +0000" stop="20261230113000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230113000 +0000" stop="20261230123000 +0000" channel="planet-docs"><title>Ancient Worlds</title><desc>Ancient Worlds on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230123000 +0000" stop="20261230140000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230140000 +0000" stop="20261230153000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230160000 +0000" stop="20261230180000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230180000 +0000" stop="20261230193000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230193000 +0000" stop="20261230203000 +0000" channel="planet-docs"><title>Ancient Worlds</title><desc>Ancient Worlds on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230203000 +0000" stop="20261230213000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230213000 +0000" stop="20261230223000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230223000 +0000" stop="20261230233000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108010000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108010000 +0000" stop="20270108030000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108030000 +0000" stop="20270108033000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108033000 +0000" stop="20270108040000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108040000 +0000" stop="20270108053000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108053000 +0000" stop="20270108073000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108073000 +0000" stop="20270108090000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108090000 +0000" stop="20270108100000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108100000 +0000" stop="20270108120000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108120000 +0000" stop="20270108140000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108140000 +0000" stop="20270108143000 +0000" channel="nature-hd"><title>Forest Secrets</title><desc>Forest Secrets on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108143000 +0000" stop="20270108160000 +0000" channel="nature-hd"><title>Forest Secrets</title><desc>Forest Secrets on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108160000 +0000" stop="20270108163000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108163000 +0000" stop="20270108173000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108173000 +0000" stop="20270108193000 +0000" channel="nature-hd"><title>Ocean Life</title><desc>Ocean Life on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108193000 +0000" stop="20270108200000 +0000" channel="nature-hd"><title>Wild Planet</title><desc>Wild Planet on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108200000 +0000" stop="20270108210000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108210000 +0000" stop="20270108220000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108220000 +0000" stop="20270108230000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
+  <programme start="20270108230000 +0000" stop="20270109000000 +0000" channel="nature-hd"><title>Mountains</title><desc>Mountains on Nature HD. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
   <programme start="20261231003000 +0000" stop="20261231013000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
   <programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
@@ -2011,27 +1988,25 @@
   <programme start="20270107210000 +0000" stop="20270107213000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
   <programme start="20270107213000 +0000" stop="20270107220000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
   <programme start="20270107220000 +0000" stop="20270108000000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
-  <programme start="20261230000000 +0000" stop="20261230013000 +0000" channel="max-life"><title>Cooking Show</title><desc>Cooking Show on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="max-life"><title>Quiz Night</title><desc>Quiz Night on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="max-life"><title>Comedy Hour</title><desc>Comedy Hour on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230030000 +0000" stop="20261230043000 +0000" channel="max-life"><title>Quiz Night</title><desc>Quiz Night on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230043000 +0000" stop="20261230053000 +0000" channel="max-life"><title>Talk Show</title><desc>Talk Show on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230053000 +0000" stop="20261230070000 +0000" channel="max-life"><title>Quiz Night</title><desc>Quiz Night on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230070000 +0000" stop="20261230083000 +0000" channel="max-life"><title>Quiz Night</title><desc>Quiz Night on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230083000 +0000" stop="20261230100000 +0000" channel="max-life"><title>Lifestyle</title><desc>Lifestyle on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230100000 +0000" stop="20261230113000 +0000" channel="max-life"><title>Home Makeover</title><desc>Home Makeover on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="max-life"><title>Lifestyle</title><desc>Lifestyle on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="max-life"><title>Lifestyle</title><desc>Lifestyle on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230123000 +0000" stop="20261230133000 +0000" channel="max-life"><title>Talk Show</title><desc>Talk Show on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="max-life"><title>Cooking Show</title><desc>Cooking Show on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230140000 +0000" stop="20261230160000 +0000" channel="max-life"><title>Quiz Night</title><desc>Quiz Night on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="max-life"><title>Travel Diaries</title><desc>Travel Diaries on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="max-life"><title>Talk Show</title><desc>Talk Show on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230190000 +0000" stop="20261230203000 +0000" channel="max-life"><title>Travel Diaries</title><desc>Travel Diaries on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="max-life"><title>Cooking Show</title><desc>Cooking Show on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="max-life"><title>Lifestyle</title><desc>Lifestyle on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="max-life"><title>Comedy Hour</title><desc>Comedy Hour on Max Life. Demo programme guide.</desc></programme>
-  <programme start="20261230223000 +0000" stop="20261231000000 +0000" channel="max-life"><title>Quiz Night</title><desc>Quiz Night on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108020000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108020000 +0000" stop="20270108030000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108030000 +0000" stop="20270108040000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108040000 +0000" stop="20270108050000 +0000" channel="planet-docs"><title>Ancient Worlds</title><desc>Ancient Worlds on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108050000 +0000" stop="20270108063000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108063000 +0000" stop="20270108073000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108073000 +0000" stop="20270108093000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108093000 +0000" stop="20270108103000 +0000" channel="planet-docs"><title>Ancient Worlds</title><desc>Ancient Worlds on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108103000 +0000" stop="20270108113000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108113000 +0000" stop="20270108130000 +0000" channel="planet-docs"><title>Ancient Worlds</title><desc>Ancient Worlds on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108130000 +0000" stop="20270108140000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108140000 +0000" stop="20270108150000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108150000 +0000" stop="20270108160000 +0000" channel="planet-docs"><title>Ancient Worlds</title><desc>Ancient Worlds on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108160000 +0000" stop="20270108173000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108173000 +0000" stop="20270108190000 +0000" channel="planet-docs"><title>Ancient Worlds</title><desc>Ancient Worlds on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108190000 +0000" stop="20270108203000 +0000" channel="planet-docs"><title>Travel Diaries</title><desc>Travel Diaries on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108203000 +0000" stop="20270108223000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108223000 +0000" stop="20270108233000 +0000" channel="planet-docs"><title>Into Space</title><desc>Into Space on Planet Docs. Demo programme guide.</desc></programme>
+  <programme start="20270108233000 +0000" stop="20270109000000 +0000" channel="planet-docs"><title>Wild Planet</title><desc>Wild Planet on Planet Docs. Demo programme guide.</desc></programme>
   <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="max-life"><title>Quiz Night</title><desc>Quiz Night on Max Life. Demo programme guide.</desc></programme>
   <programme start="20261231010000 +0000" stop="20261231023000 +0000" channel="max-life"><title>Travel Diaries</title><desc>Travel Diaries on Max Life. Demo programme guide.</desc></programme>
   <programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="max-life"><title>Lifestyle</title><desc>Lifestyle on Max Life. Demo programme guide.</desc></programme>
@@ -2192,4 +2167,22 @@
   <programme start="20270107203000 +0000" stop="20270107210000 +0000" channel="max-life"><title>Comedy Hour</title><desc>Comedy Hour on Max Life. Demo programme guide.</desc></programme>
   <programme start="20270107210000 +0000" stop="20270107220000 +0000" channel="max-life"><title>Travel Diaries</title><desc>Travel Diaries on Max Life. Demo programme guide.</desc></programme>
   <programme start="20270107220000 +0000" stop="20270108000000 +0000" channel="max-life"><title>Home Makeover</title><desc>Home Makeover on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108000000 +0000" stop="20270108020000 +0000" channel="max-life"><title>Comedy Hour</title><desc>Comedy Hour on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108020000 +0000" stop="20270108033000 +0000" channel="max-life"><title>Travel Diaries</title><desc>Travel Diaries on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108033000 +0000" stop="20270108050000 +0000" channel="max-life"><title>Talk Show</title><desc>Talk Show on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108050000 +0000" stop="20270108060000 +0000" channel="max-life"><title>Home Makeover</title><desc>Home Makeover on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108060000 +0000" stop="20270108063000 +0000" channel="max-life"><title>Talk Show</title><desc>Talk Show on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108063000 +0000" stop="20270108083000 +0000" channel="max-life"><title>Comedy Hour</title><desc>Comedy Hour on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108083000 +0000" stop="20270108103000 +0000" channel="max-life"><title>Travel Diaries</title><desc>Travel Diaries on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108103000 +0000" stop="20270108113000 +0000" channel="max-life"><title>Talk Show</title><desc>Talk Show on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108113000 +0000" stop="20270108133000 +0000" channel="max-life"><title>Travel Diaries</title><desc>Travel Diaries on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108133000 +0000" stop="20270108150000 +0000" channel="max-life"><title>Cooking Show</title><desc>Cooking Show on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108150000 +0000" stop="20270108160000 +0000" channel="max-life"><title>Cooking Show</title><desc>Cooking Show on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108160000 +0000" stop="20270108170000 +0000" channel="max-life"><title>Talk Show</title><desc>Talk Show on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108170000 +0000" stop="20270108180000 +0000" channel="max-life"><title>Cooking Show</title><desc>Cooking Show on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108180000 +0000" stop="20270108190000 +0000" channel="max-life"><title>Travel Diaries</title><desc>Travel Diaries on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108190000 +0000" stop="20270108210000 +0000" channel="max-life"><title>Travel Diaries</title><desc>Travel Diaries on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108210000 +0000" stop="20270108223000 +0000" channel="max-life"><title>Talk Show</title><desc>Talk Show on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108223000 +0000" stop="20270108233000 +0000" channel="max-life"><title>Talk Show</title><desc>Talk Show on Max Life. Demo programme guide.</desc></programme>
+  <programme start="20270108233000 +0000" stop="20270109000000 +0000" channel="max-life"><title>Quiz Night</title><desc>Quiz Night on Max Life. Demo programme guide.</desc></programme>
 </tv>
